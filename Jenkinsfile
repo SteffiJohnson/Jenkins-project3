@@ -24,7 +24,7 @@ pipeline {
                 }
             }
         }
-        stage('deploy to apche2') {
+        stage('deploy to apache2') {
             steps{
                 sh 'cp -rv dist/keyshell/* /var/www/html/'
             }
